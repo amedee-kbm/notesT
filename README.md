@@ -66,7 +66,7 @@ The subcommands remain available for scripting and quick capture from the shell:
 
 | Command | Description |
 |---------|-------------|
-| `cards add [TITLE]` | Create a card. Prompts for the title if omitted, then reads the body from stdin (finish with Ctrl-Z⏎ on Windows, Ctrl-D elsewhere). The body may be empty. |
+| `cards add [TITLE]` | Create a card. Prompts for the title if omitted, then reads the body from stdin (finish with Ctrl-Z⏎ or Ctrl-D). The body may be empty. |
 | `cards list` | List all cards, newest first, numbered (plain table, safe to pipe). |
 | `cards view <REF>` | Render a card as markdown. |
 | `cards edit <REF>` | Open the card's body in your `$EDITOR` (Notepad on Windows if unset). Title and slug are preserved. |
@@ -81,7 +81,7 @@ can change as cards are added or removed; the slug is the stable identifier.
 
 ```sh
 cards                                          # open the interactive browser
-cards add "A brilliant line I read today"      # type the body, then Ctrl-Z⏎ (Windows)
+cards add "A brilliant line I read today"      # type the body, then Ctrl-Z⏎
 cards list
 cards view 1
 cards view meeting-notes
