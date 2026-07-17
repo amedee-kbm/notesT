@@ -1,16 +1,16 @@
-# index-cards
+# notesT
 
-A simple command-line index-card tool. Each card is a plain markdown file with
+A simple command-line note taking tool. Each card is a plain markdown file with
 YAML front matter, stored in a single directory — human-readable, greppable, and
-easy to back up or sync.
+easy to back up or sync. Inspired by [Zettelkasten](https://en.wikipedia.org/wiki/Zettelkasten),
+each note should ideally record one small piece of information.
 
 ## Install
 
 Requires [uv](https://docs.astral.sh/uv/) and Python 3.11+.
 
 ```sh
-uv sync                 # set up the environment
-uv run cards --help     # run from the project during development
+uv sync             # set up the environment
 ```
 
 To install `cards` as a global command:
@@ -80,8 +80,8 @@ can change as cards are added or removed; the slug is the stable identifier.
 ## Examples
 
 ```sh
-cards                          # open the interactive browser
-cards add "Meeting notes"      # type the body, then Ctrl-Z⏎ (Windows)
+cards                                          # open the interactive browser
+cards add "A brilliant line I read today"      # type the body, then Ctrl-Z⏎ (Windows)
 cards list
 cards view 1
 cards view meeting-notes
